@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-29T10:54:46.064245+00:00",
+ "checked_at": "2026-11-29T19:07:20.648757+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -110,7 +110,7 @@
    "tier": "B",
    "ok": true,
    "entries": 7,
-   "kept": 3,
+   "kept": 4,
    "error": ""
   },
   {
@@ -124,10 +124,10 @@
   {
    "name": "Heddels",
    "tier": "B",
-   "ok": false,
-   "entries": 0,
+   "ok": true,
+   "entries": 10,
    "kept": 0,
-   "error": "415 Client Error: Unsupported Media Type for url: https://www.heddels.com/feed/"
+   "error": ""
   },
   {
    "name": "r/frugalmalefashion",
