@@ -5,8 +5,18 @@
 <link>https://chervinkos.github.io/rss-custom</link>
 <description>Only items labelled Review</description>
 <language>en</language>
-<lastBuildDate>Sun, 29 Nov 2026 23:53:54 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 13:00:00 GMT</lastBuildDate>
 <atom:link href="https://chervinkos.github.io/rss-custom/feed-review.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[Review] Brooks fans rejoice: The Glycerin Max 3 fixes everything</title>
+<link>https://believeintherun.com/shoe-reviews/brooks-glycerin-max-3-review/</link>
+<guid isPermaLink="false">f0f9940cb87929f8</guid>
+<pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
+<source url="https://believeintherun.com/">Believe in the Run</source>
+<category>Review</category>
+<description>The post Brooks fans rejoice: The Glycerin Max 3 fixes everything appeared first on Believe in the Run . Source: Believe in the Run</description>
+<enclosure url="https://believeintherun.com/media/2026-11-25/bede963c-ca16-4207-8f62-1effcef76181.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>[Review] Anta Kaibrid Performance Review</title>
 <link>https://weartesters.com/anta-kaibrid-performance-review/</link>
@@ -176,25 +186,6 @@
 <category>Review</category>
 <description>The post Here's everything coming in Nike's next generation of innovation appeared first on Believe in the Run . Source: Believe in the Run</description>
 <enclosure url="https://believeintherun.com/media/2026-11-18/579c1b17-449d-4fa7-a61b-07cefec414d3.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>[Review] Deadlast is building running gear for the back of the pack</title>
-<link>https://believeintherun.com/articles/deadlast-running-apparel-collection</link>
-<guid isPermaLink="false">f472775595e07120</guid>
-<pubDate>Wed, 18 Nov 2026 14:00:00 GMT</pubDate>
-<source url="https://believeintherun.com/">Believe in the Run</source>
-<category>Review</category>
-<description>The post Deadlast is building running gear for the back of the pack appeared first on Believe in the Run . Source: Believe in the Run</description>
-<enclosure url="https://believeintherun.com/media/2026-11-16/d7a84b97-798d-4896-996b-eb60004014e7.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>[Review] Air Jordan 11 Green Screen Review</title>
-<link>https://weartesters.com/air-jordan-11-green-screen-review/</link>
-<guid isPermaLink="false">1e150856fa6de4fb</guid>
-<pubDate>Tue, 17 Nov 2026 21:56:45 GMT</pubDate>
-<source url="https://weartesters.com/">WearTesters</source>
-<category>Review</category>
-<description>Jordan Brand has been celebrating the 30th anniversary of Space Jam this year, and the Air Jordan 11… Source: WearTesters</description>
 </item>
 </channel>
 </rss>
