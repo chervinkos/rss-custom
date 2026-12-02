@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-01T15:49:37.154736+00:00",
+ "checked_at": "2026-12-02T13:45:49.631004+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -14,7 +14,7 @@
    "tier": "A",
    "ok": true,
    "entries": 10,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   {
@@ -30,7 +30,7 @@
    "tier": "A",
    "ok": true,
    "entries": 20,
-   "kept": 16,
+   "kept": 14,
    "error": ""
   },
   {
@@ -46,7 +46,7 @@
    "tier": "A",
    "ok": true,
    "entries": 18,
-   "kept": 4,
+   "kept": 3,
    "error": ""
   },
   {
@@ -109,8 +109,8 @@
    "name": "Highsnobiety",
    "tier": "B",
    "ok": true,
-   "entries": 10,
-   "kept": 7,
+   "entries": 7,
+   "kept": 3,
    "error": ""
   },
   {
@@ -206,7 +206,7 @@
    "tier": "B",
    "ok": true,
    "entries": 25,
-   "kept": 19,
+   "kept": 0,
    "error": ""
   }
  ]
