@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T04:56:20.034286+00:00",
+ "checked_at": "2026-12-08T16:29:51.543249+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -29,8 +29,8 @@
    "name": "Hypebeast Footwear",
    "tier": "A",
    "ok": true,
-   "entries": 19,
-   "kept": 14,
+   "entries": 20,
+   "kept": 18,
    "error": ""
   },
   {
@@ -54,7 +54,7 @@
    "tier": "A",
    "ok": true,
    "entries": 25,
-   "kept": 24,
+   "kept": 25,
    "error": ""
   },
   {
@@ -109,8 +109,8 @@
    "name": "Highsnobiety",
    "tier": "B",
    "ok": true,
-   "entries": 10,
-   "kept": 6,
+   "entries": 13,
+   "kept": 7,
    "error": ""
   },
   {
