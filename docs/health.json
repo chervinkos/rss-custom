@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-11T11:44:35.769827+00:00",
+ "checked_at": "2026-12-12T05:44:23.604411+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -14,7 +14,7 @@
    "tier": "A",
    "ok": true,
    "entries": 10,
-   "kept": 6,
+   "kept": 8,
    "error": ""
   },
   {
@@ -30,7 +30,7 @@
    "tier": "A",
    "ok": true,
    "entries": 20,
-   "kept": 15,
+   "kept": 14,
    "error": ""
   },
   {
@@ -109,8 +109,8 @@
    "name": "Highsnobiety",
    "tier": "B",
    "ok": true,
-   "entries": 7,
-   "kept": 4,
+   "entries": 5,
+   "kept": 2,
    "error": ""
   },
   {
@@ -175,7 +175,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://kith.com/collections/all.atom"
+   "error": "403 Client Error: Forbidden for url: https://kith.com/collections/all.atom"
   },
   {
    "name": "Concepts",
@@ -183,7 +183,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://cncpts.com/collections/all.atom"
+   "error": "403 Client Error: Forbidden for url: https://cncpts.com/collections/all.atom"
   },
   {
    "name": "Bodega",
@@ -191,7 +191,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://bdgastore.com/collections/all.atom"
+   "error": "403 Client Error: Forbidden for url: https://bdgastore.com/collections/all.atom"
   },
   {
    "name": "Undefeated",
@@ -199,15 +199,15 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://undefeated.com/collections/all.atom"
+   "error": "403 Client Error: Forbidden for url: https://undefeated.com/collections/all.atom"
   },
   {
    "name": "A Ma Maniére",
    "tier": "B",
-   "ok": true,
-   "entries": 25,
-   "kept": 8,
-   "error": ""
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "403 Client Error: Forbidden for url: https://www.a-ma-maniere.com/collections/all.atom"
   }
  ]
 }
