@@ -5,8 +5,28 @@
 <link>https://chervinkos.github.io/rss-custom</link>
 <description>Only items labelled Review</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 14:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 14:00:00 GMT</lastBuildDate>
 <atom:link href="https://chervinkos.github.io/rss-custom/feed-review.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[Review] This mountain-ready watch proves that Suunto is back on top</title>
+<link>https://believeintherun.com/gear-reviews/suunto-race-3s-review/</link>
+<guid isPermaLink="false">008f391dac339ed8</guid>
+<pubDate>Wed, 16 Dec 2026 14:00:00 GMT</pubDate>
+<source url="https://believeintherun.com/">Believe in the Run</source>
+<category>Review</category>
+<description>The post This mountain-ready watch proves that Suunto is back on top appeared first on Believe in the Run . Source: Believe in the Run</description>
+<enclosure url="https://believeintherun.com/media/2026-12-15/c1ca20e8-35da-49b6-954d-21a60b5f0bbf.jpg" length="0" type="image/jpeg"/>
+</item>
+<item>
+<title>[Review] We just set a half marathon PR in this Craft gravel shoe</title>
+<link>https://believeintherun.com/shoe-reviews/craft-kype-gravel-review/</link>
+<guid isPermaLink="false">14489de02d3cbe2a</guid>
+<pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
+<source url="https://believeintherun.com/">Believe in the Run</source>
+<category>Review</category>
+<description>The post We just set a half marathon PR in this Craft gravel shoe appeared first on Believe in the Run . Source: Believe in the Run</description>
+<enclosure url="https://believeintherun.com/media/2026-12-14/95bd7763-b837-4e34-beb5-d56a6edd472e.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>[Review] Nnormal's fall collection is ready for race day (and so are we)</title>
 <link>https://believeintherun.com/gear-reviews/nnormal-fall-winter-collection-2027/</link>
@@ -290,16 +310,6 @@
 <source url="https://weartesters.com/">WearTesters</source>
 <category>Review</category>
 <description>The latest iteration of New Balance‘s flagship silhouette is here, and the New Balance 990 V7 is an… Source: WearTesters</description>
-</item>
-<item>
-<title>[Review] Hoka and 66°North are celebrating 100 years in style</title>
-<link>https://believeintherun.com/articles/hoka-66north-collab-tor-ultra-low</link>
-<guid isPermaLink="false">8e57ce2ac292f603</guid>
-<pubDate>Thu, 03 Dec 2026 13:00:00 GMT</pubDate>
-<source url="https://believeintherun.com/">Believe in the Run</source>
-<category>Review</category>
-<description>The post Hoka and 66°North are celebrating 100 years in style appeared first on Believe in the Run . Source: Believe in the Run</description>
-<enclosure url="https://believeintherun.com/media/2026-12-01/b39e4586-2713-491c-a8be-424cb25d748c.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
