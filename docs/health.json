@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-16T23:31:08.192973+00:00",
+ "checked_at": "2026-12-17T03:28:17.910892+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -14,7 +14,7 @@
    "tier": "A",
    "ok": true,
    "entries": 10,
-   "kept": 7,
+   "kept": 6,
    "error": ""
   },
   {
@@ -54,7 +54,7 @@
    "tier": "A",
    "ok": true,
    "entries": 25,
-   "kept": 23,
+   "kept": 24,
    "error": ""
   },
   {
@@ -63,7 +63,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/SneakerDeals/new/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/SneakerDeals/new/.rss"
   },
   {
    "name": "r/midsoledeals",
@@ -71,7 +71,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/midsoledeals/new/.rss"
+   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/midsoledeals/new/.rss"
   },
   {
    "name": "r/Sneakers",
