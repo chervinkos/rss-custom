@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T12:28:17.356355+00:00",
+ "checked_at": "2026-12-18T17:50:22.845476+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -14,7 +14,7 @@
    "tier": "A",
    "ok": true,
    "entries": 10,
-   "kept": 8,
+   "kept": 7,
    "error": ""
   },
   {
@@ -63,7 +63,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://www.reddit.com/r/SneakerDeals/new/.rss"
+   "error": "429 Client Error: Too Many Requests for url: https://www.reddit.com/r/SneakerDeals/new/.rss"
   },
   {
    "name": "r/midsoledeals",
@@ -109,8 +109,8 @@
    "name": "Highsnobiety",
    "tier": "B",
    "ok": true,
-   "entries": 5,
-   "kept": 2,
+   "entries": 6,
+   "kept": 1,
    "error": ""
   },
   {
