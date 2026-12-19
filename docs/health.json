@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-18T21:49:58.775821+00:00",
+ "checked_at": "2026-12-19T01:09:20.100223+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -94,7 +94,7 @@
    "tier": "B",
    "ok": true,
    "entries": 7,
-   "kept": 5,
+   "kept": 7,
    "error": ""
   },
   {
@@ -109,8 +109,8 @@
    "name": "Highsnobiety",
    "tier": "B",
    "ok": true,
-   "entries": 9,
-   "kept": 2,
+   "entries": 10,
+   "kept": 3,
    "error": ""
   },
   {
