@@ -1,7 +1,49 @@
 {
- "updated_at": "2026-12-20T02:15:36.983818+00:00",
+ "updated_at": "2026-12-20T08:40:56.150432+00:00",
  "count": 600,
  "items": [
+  {
+   "id": "deda106f0d4f9e45",
+   "title": "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
+   "link": "https://hypebeast.com/2026/12/subu-and-moma-turn-three-modern-art-icons-into-winter-slippers",
+   "source": "Hypebeast Footwear",
+   "site": "https://hypebeast.com/footwear",
+   "tier": "A",
+   "published": "2026-12-20T04:30:36+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Drop",
+    "Collab"
+   ],
+   "summary": "Name: SUBU × MoMA Design Store SlippersMSRP: $85 USDRelease Date: Available NowWhere to Buy: MoMA Design StoreSUBU and MoMA Design Store have teamed up on three new slippers that spotlights iconic modern artwork.Each pair reproduces a different painting across its quilted shell, with the padded channels cutting the artwork into soft bands. The first is Vincent van Gogh's \"The Starry Night (1889)\",",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Fsubu-moma-design-store-art-slippers-vincent-van-gogh-the-starry-night-piet-mondrian-broadway-boogie-woogie-alma-woodsey-thomas-collaboration-release-info.jpg?w=800&cbr=1&q=90&fit=max",
+   "prices": [
+    "$85"
+   ],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
+   "id": "ec13967b536c3d72",
+   "title": "Slam City Skates Gives the adidas Samba a Predator Tongue",
+   "link": "https://hypebeast.com/2026/12/slam-city-skates-adidas-slamba-40th-anniversary-la8720-release-info",
+   "source": "Hypebeast Footwear",
+   "site": "https://hypebeast.com/footwear",
+   "tier": "A",
+   "published": "2026-12-20T03:10:11+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Drop",
+    "Collab"
+   ],
+   "summary": "Summary Slam City Skates borrows the adidas Predator’s fold-over tongue for its 40th anniversary Samba.The 200-pair release comes in numbered boxes and retails for £89.99 GBP. Name: Slam City Skates x adidas SlambaColorway: Black/White/Better ScarletSKU: LA8720Retail Price: £89.99 GBPWhere to Buy: Slam City SkatesSlam City Skates borrowed the most recognizable part of a ’90s football boot for its ",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fslamba-40-home.jpg?w=800&cbr=1&q=90&fit=max",
+   "prices": [
+    "£89.99"
+   ],
+   "also_in": [],
+   "coverage": 1
+  },
   {
    "id": "64af81543d1f2648",
    "title": "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
@@ -467,6 +509,28 @@
    "coverage": 1
   },
   {
+   "id": "075af1541fe62061",
+   "title": "Nike G.T. Cut 4 Basketball Shoes $79.48 + Free Shipping",
+   "link": "https://slickdeals.net/f/20558055-nike-g-t-cut-4-basketball-shoes-79-48-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "source": "Slickdeals: sneakers",
+   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
+   "tier": "A",
+   "published": "2026-12-19T02:35:06+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Sale"
+   ],
+   "summary": "Nike has Nike G.T. Cut 4 Basketball Shoes (University Gold/Black/Multi-Color, Select Sizes) for *$105.97 *- *25%* off with promo code FINISH in cart =* $79.48*. Shipping is free on *$50*+ for Nike...",
+   "image": "https://static.slickdealscdn.com/attachment/3/5/6/1/1/6/5/9/300x300/22998930.thumb",
+   "prices": [
+    "$79.48",
+    "$105.97",
+    "$50"
+   ],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
    "id": "d446aa1845994b43",
    "title": "Nike Covers The Dunk Low In Candy Hearts For Valentine’s Day 2027",
    "link": "https://sneakerbardetroit.com/nike-dunk-low-valentines-day-candy-heart-red-ir2427-600/",
@@ -481,6 +545,27 @@
    "summary": "Candy hearts remain a common theme throughout much of Nike’s Valentine’s Day 2027 range. After appearing on an all-white Air Force 1 Low in October, they now cover most of this Dunk Low. Unlike the aforementioned AF1, which limited them to the Swooshes, almost no area of this shoe escapes at least one candy heart. […] The post Nike Covers The Dunk Low In Candy Hearts For Valentine’s Day 2027 appea",
    "image": null,
    "prices": [],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
+   "id": "99acd17fd5a48bd3",
+   "title": "adidas men Response Runner Shoes (Core Black / Cloud White / Cloud White) $22.4",
+   "link": "https://slickdeals.net/f/20557293-adidas-men-response-runner-shoes-core-black-cloud-white-cloud-white-22-4?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "source": "Slickdeals: sneakers",
+   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
+   "tier": "A",
+   "published": "2026-12-18T23:40:35+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Sale"
+   ],
+   "summary": "adidas men Response Runner Shoes (Core Black / Cloud White / Cloud White) *$22.40* Apply code *DECEMBER20* at checkout. Free shipping. _Details_ * Regular fit * Lace closure * Upper:...",
+   "image": "https://static.slickdealscdn.com/attachment/3/3/2/8/0/4/4/7/300x300/22997535.thumb",
+   "prices": [
+    "$22.4",
+    "$22.40"
+   ],
    "also_in": [],
    "coverage": 1
   },
@@ -1019,6 +1104,27 @@
    "coverage": 1
   },
   {
+   "id": "75bd056f7bb5b823",
+   "title": "adidas men Duramo SL 2 Wide Running Shoes (Core Black / Cloud White / Grey Five) $23.2",
+   "link": "https://slickdeals.net/f/20555172-adidas-men-duramo-sl-2-wide-running-shoes-core-black-cloud-white-grey-five-23-2?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "source": "Slickdeals: sneakers",
+   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
+   "tier": "A",
+   "published": "2026-12-18T16:10:43+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Sale"
+   ],
+   "summary": "adidas men Duramo SL 2 Wide Running Shoes (Core Black / Cloud White / Grey Five) *$23.20* Apply code *DECEMBER20* at checkout. Free shipping. _Details_ * Wide fit * Lace closure * Upper:...",
+   "image": "https://static.slickdealscdn.com/attachment/3/3/2/8/0/4/4/7/300x300/22991955.thumb",
+   "prices": [
+    "$23.2",
+    "$23.20"
+   ],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
    "id": "5eb380de6ee502a3",
    "title": "Nike Air Max 1 “Lost Samples” Releases March 2027",
    "link": "https://sneakerbardetroit.com/nike-air-max-1-lost-samples/",
@@ -1069,6 +1175,27 @@
    "summary": "It’s almost hard to imagine the frenzy around the Air Max 95 OG upon release. After finally giving in to years of consumer fervor asking... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post The Nike Air Max 95 Swaps Waves For Hearts In A \"Valentine's Day\" Duo appeared first on Sneaker News . The post The Nike Air Max 95 Swaps Waves For Hearts In A “Valentine’s Day” Duo ",
    "image": "https://sneakernews.com/wp-content/uploads/2026/12/nike-air-max-95-valentines-day-IR5114-100-2.jpg",
    "prices": [],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
+   "id": "24e77fe53adfba7f",
+   "title": "adidas Women's Galaxy 7 Running Shoes (3 Colors) From $20.00 + Free Shipping",
+   "link": "https://slickdeals.net/f/20555025-adidas-women-s-galaxy-7-running-shoes-3-colors-from-20-00-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "source": "Slickdeals: sneakers",
+   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
+   "tier": "A",
+   "published": "2026-12-18T15:50:36+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Sale"
+   ],
+   "summary": "adidas via eBay [ebay.com] has *adidas Women's Galaxy 7 Running Shoes* on sale from $20 - 20% off when you apply promo code DECEMBER20 at checkout = *$20.* *Shipping is free.* Available...",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/6/9/8/5/5/0/300x300/22991277.thumb",
+   "prices": [
+    "$20.00",
+    "$20"
+   ],
    "also_in": [],
    "coverage": 1
   },
@@ -1169,6 +1296,27 @@
    "image": "https://static.slickdealscdn.com/attachment/1/9/1/2/6/8/2/300x300/22990575.thumb",
    "prices": [
     "$24.97",
+    "$50"
+   ],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
+   "id": "2f9954f57b6d8aa3",
+   "title": "Ugg Women's Heritage Lace-Up Slipper Shoes (2 Colors) $69.97 + Free Shipping",
+   "link": "https://slickdeals.net/f/20554620-ugg-women-s-heritage-lace-up-slipper-shoes-2-colors-69-97-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "source": "Slickdeals: sneakers",
+   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
+   "tier": "A",
+   "published": "2026-12-18T14:44:17+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Sale"
+   ],
+   "summary": "Anthropologie [anthropologie.com] has *Ugg Women's Heritage Lace-Up Slippers* (2 Colors) on sale for *$69.97* (see price in cart). Shipping is free on orders $50+.",
+   "image": "https://static.slickdealscdn.com/attachment/1/9/1/2/6/8/2/300x300/22990461.thumb",
+   "prices": [
+    "$69.97",
     "$50"
    ],
    "also_in": [],
@@ -1287,6 +1435,24 @@
     "$19.99",
     "$35"
    ],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
+   "id": "d86438078207deeb",
+   "title": "New Balance Women's FuelCell VB-01 V1 Volleyball Shoe, White/Pearl Grey, 12.5 M",
+   "link": "https://slickdeals.net/f/20553540-new-balance-women-s-fuelcell-vb-01-v1-volleyball-shoe-white-pearl-grey-12-5-m?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "source": "Slickdeals: sneakers",
+   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
+   "tier": "A",
+   "published": "2026-12-18T11:30:27+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Sale"
+   ],
+   "summary": "This particular style and size at price displayed (26.91 with a coupon to bring it to 21.53). Other sizes are on various levels of discounts as well. FuelCell foam delivers a propulsive feel to...",
+   "image": "https://static.slickdealscdn.com/attachment/3/4/8/5/6/7/7/3/300x300/22987209.thumb",
+   "prices": [],
    "also_in": [],
    "coverage": 1
   },
@@ -1788,6 +1954,27 @@
    "summary": "Over the last couple of years, IShowSpeed has globetrotted and hung out with many of the world’s top athletes, and taken his millions of followers with him. Less than a month after releasing his first shoe internationally, he’s now set to drop the Balun SPD-01 in the USA. And you may well be able to […] The post IShowSpeed’s Balun SPD-01 Launches in the U.S. With 30-Minute Gopuff Delivery appeared",
    "image": null,
    "prices": [],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
+   "id": "79198af1819cf25c",
+   "title": "Nike Men's Flex Experience Run 12 Running Shoes (Astronomy Blue) $44.98 + Free Shipping on $50+",
+   "link": "https://slickdeals.net/f/20549610-nike-men-s-flex-experience-run-12-running-shoes-astronomy-blue-44-98-free-shipping-on-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "source": "Slickdeals: sneakers",
+   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
+   "tier": "A",
+   "published": "2026-12-17T18:35:55+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Sale"
+   ],
+   "summary": "Nike [nike.com]has Nike Men's Flex Experience Run 12 Running Shoes (Astronomy Blue) on sale for $44.98 with 25% off coupon code \"FINISH\". Shipping is free on $50+ for Nike Members (free to join),...",
+   "image": "https://static.slickdealscdn.com/attachment/5/4/6/0/7/3/300x300/22980924.thumb",
+   "prices": [
+    "$44.98",
+    "$50"
+   ],
    "also_in": [],
    "coverage": 1
   },
@@ -2533,6 +2720,27 @@
    "summary": "Devin Booker treated Michigan sneakerheads to a couple of nice pairs during his most recent stint in Detroit. He’s already worn the “Sun” Book 3 in a few games, so he took this time to lace up something special. Book warmed up in a “Detroit Red Wings” colorway of the Book 2, and then laced […] The post Devin Booker Debuts The Nike Book 3 “Pink Rattlesnake” appeared first on Sneaker Bar Detroit .",
    "image": null,
    "prices": [],
+   "also_in": [],
+   "coverage": 1
+  },
+  {
+   "id": "5464decbbdef8c9a",
+   "title": "Nike Men's Vomero 18 RR Shoes (Summit White/Metallic Silver/Black) $87.50 + Free S&H",
+   "link": "https://slickdeals.net/f/20546085-nike-men-s-vomero-18-rr-shoes-summit-white-metallic-silver-black-87-50-free-s-h?utm_source=rss&utm_content=def&utm_medium=RSS2",
+   "source": "Slickdeals: sneakers",
+   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
+   "tier": "A",
+   "published": "2026-12-17T03:25:40+00:00",
+   "first_seen": "2026-12-20T08:40:56.150432+00:00",
+   "signals": [
+    "Sale"
+   ],
+   "summary": "Champs Sports [champssports.com] has *Nike Men's Vomero 18 RR Shoes (Summit White/Metallic Silver/Black)* for *$87.49 *when you check out with promo code XTRA30. Shipping is free for FLX Rewards...",
+   "image": "https://static.slickdealscdn.com/attachment/1/3/5/8/6/2/3/300x300/22967430.thumb",
+   "prices": [
+    "$87.50",
+    "$87.49"
+   ],
    "also_in": [],
    "coverage": 1
   },
@@ -11235,196 +11443,6 @@
    ],
    "summary": "The post First Look: CEP's running shoe revolution is just beginning appeared first on Believe in the Run .",
    "image": "https://believeintherun.com/media/2026-12-07/df0783f4-7e4d-4af3-b0c2-71b4ada99c5a.jpg",
-   "prices": [],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "8e642d6849729fdb",
-   "title": "NIKE AIR FORCE 1 \"UNIVERSITY OF TEXAS\"",
-   "link": "https://www.a-ma-maniere.com/products/nike-air-force-1-university-of-texas",
-   "source": "A Ma Maniére",
-   "site": "https://www.a-ma-maniere.com/",
-   "tier": "B",
-   "published": "2026-12-07T16:49:06+00:00",
-   "first_seen": "2026-12-08T04:56:20.034286+00:00",
-   "signals": [
-    "Drop"
-   ],
-   "summary": "Vendor: NIKE Type: SNEAKERS Price: 125.00 Low top sneakers. Desert Orange suede upper with nubuck overlays on the Swoosh logos, eyestays and heel tabs. Perforated toe box. Padded collar and tongue. Front lacing. Nike Swoosh branding on the side panels. Debossed University of Texas logo on the lateral side of the left shoe and Longhorns mascot on the right shoe. University of Texas athletic program",
-   "image": "https://cdn.shopify.com/s/files/1/0626/9065/files/AF1LOWTXUNI-1.jpg?v=1792165998",
-   "prices": [],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "0800ca47245a2813",
-   "title": "Action Bronson x New Balance 2811 “Rain Dance” and “Juice Juice” Release December 10th",
-   "link": "https://sneakerbardetroit.com/action-bronson-new-balance-2811-rain-dance-juice-juice/",
-   "source": "Sneaker Bar Detroit",
-   "site": "https://sneakerbardetroit.com/",
-   "tier": "A",
-   "published": "2026-12-07T16:35:05+00:00",
-   "first_seen": "2026-12-08T04:56:20.034286+00:00",
-   "signals": [
-    "Drop",
-    "Collab"
-   ],
-   "summary": "Action Bronson has two more New Balance 2811 colorways coming before the end of 2026, both of which he recently shared on social media. Dubbed “Rain Dance” and “Juice Juice,” the sneakers round out a busy year for the Queens rapper, who has also been working with Oakley and G-Shock outside of his New Balance […] The post Action Bronson x New Balance 2811 “Rain Dance” and “Juice Juice” Release Dece",
-   "image": null,
-   "prices": [],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "0a4f949ab9ed4253",
-   "title": "Nike Air Max Ishod Skate Shoes (Blue Void) $54.73 + Free Shipping",
-   "link": "https://slickdeals.net/f/20492160-nike-air-max-ishod-skate-shoes-blue-void-54-73-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2",
-   "source": "Slickdeals: sneakers",
-   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
-   "tier": "A",
-   "published": "2026-12-07T16:34:02+00:00",
-   "first_seen": "2026-12-08T04:56:20.034286+00:00",
-   "signals": [
-    "Sale"
-   ],
-   "summary": "Nike [nike.com] has *Nike Air Max Ishod Skate Sneakers (Blue Void/Radiant Blue/Bright Blue/Metallic Silver)* on sale for $72.97 - 25% off when you apply promo code GIFTS at checkout = *$54.73*....",
-   "image": "https://static.slickdealscdn.com/attachment/1/9/1/2/6/8/2/300x300/22823910.thumb",
-   "prices": [
-    "$54.73",
-    "$72.97"
-   ],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "0cab79488f8aacfb",
-   "title": "Action Bronson Unveils Two More New Balance 2811s For December",
-   "link": "https://sneakernews.com/2026/12/07/action-bronson-baklava-new-balance-2811-rain-dance-juice-juice/",
-   "source": "Sneaker News",
-   "site": "https://sneakernews.com/",
-   "tier": "A",
-   "published": "2026-12-07T16:00:49+00:00",
-   "first_seen": "2026-12-07T16:03:24.151620+00:00",
-   "signals": [
-    "Other"
-   ],
-   "summary": "Queens’ Action Bronson has always had an expansive universe around him, filling out the spaces beyond his musical career with explorations of culinary craft, travel,... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post Action Bronson Unveils Two More New Balance 2811s For December appeared first on Sneaker News . The post Action Bronson Unveils Two More New Balance 2811",
-   "image": "https://sneakernews.com/wp-content/uploads/2026/12/action-bronson-baklava-new-balance-2811-juice-juice-U28118NQ-1.jpg",
-   "prices": [],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "0899d8f950a4a3b1",
-   "title": "Air Jordan 1 High OG “Beyond the Spider-Verse” First Look",
-   "link": "https://sneakerbardetroit.com/spider-man-air-jordan-1-beyond-the-spider-verse/",
-   "source": "Sneaker Bar Detroit",
-   "site": "https://sneakerbardetroit.com/",
-   "tier": "A",
-   "published": "2026-12-07T15:52:21+00:00",
-   "first_seen": "2026-12-07T16:03:24.151620+00:00",
-   "signals": [
-    "Drop"
-   ],
-   "summary": "The first look at the Air Jordan 1 High OG “Beyond the Spider-Verse” comes courtesy of the newly released trailer for the upcoming Spider-Man movie. While we’re only seeing a cartoon version of the sneaker on Miles Morales, it does give us a better idea of what Jordan Brand has planned for Summer 2027. The […] The post Air Jordan 1 High OG “Beyond the Spider-Verse” First Look appeared first on Sne",
-   "image": null,
-   "prices": [],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "87f89e7566ab0d73",
-   "title": "Nike Kids' Force 1 Low Shoes (6 Colors) $28.48 + Free Shipping on $50+",
-   "link": "https://slickdeals.net/f/20491800-nike-kids-force-1-low-shoes-6-colors-28-48-free-shipping-on-50?utm_source=rss&utm_content=def&utm_medium=RSS2",
-   "source": "Slickdeals: sneakers",
-   "site": "https://slickdeals.net/newsearch.php?q=sneakers",
-   "tier": "A",
-   "published": "2026-12-07T15:34:46+00:00",
-   "first_seen": "2026-12-07T16:03:24.151620+00:00",
-   "signals": [
-    "Sale"
-   ],
-   "summary": "Nike [nike.com] has *Nike Little Kids' Boys' or Girls' Force 1 Low Sneakers (6 Colors)* on sale for $37.97 - 25% off when you apply promo code GIFTS at checkout = *$28.48*. Shipping is free on $50+...",
-   "image": "https://static.slickdealscdn.com/attachment/1/9/1/2/6/8/2/300x300/22823016.thumb",
-   "prices": [
-    "$28.48",
-    "$50",
-    "$37.97"
-   ],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "3833de724072d095",
-   "title": "First Look At The Air Jordan 1 “Beyond The Spider-Verse”",
-   "link": "https://sneakernews.com/2026/12/07/air-jordan-1-beyond-the-spider-verse-ja1074-001/",
-   "source": "Sneaker News",
-   "site": "https://sneakernews.com/",
-   "tier": "A",
-   "published": "2026-12-07T15:30:17+00:00",
-   "first_seen": "2026-12-07T16:03:24.151620+00:00",
-   "signals": [
-    "Drop"
-   ],
-   "summary": "Marvel just dropped the trailer for “Spider-Man: Beyond the Spider-Verse” and gave us our first look at one of 2027’s most anticipated sneaker releases in... © Sneaker News , 2026. | Permalink | No comment | Add to del.icio.us The post First Look At The Air Jordan 1 “Beyond The Spider-Verse” appeared first on Sneaker News . The post First Look At The Air Jordan 1 “Beyond The Spider-Verse” appeared",
-   "image": "https://sneakernews.com/wp-content/uploads/2026/12/air-jordan-1-beyond-the-spider-verse-ja1074-001-3.jpg",
-   "prices": [],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "d821360d4e234aa2",
-   "title": "GYAKUSOU X NIKE AIR ZOOM ALPHAFLY 4",
-   "link": "https://www.a-ma-maniere.com/products/gyakusou-x-nike-air-zoom-alphafly-4",
-   "source": "A Ma Maniére",
-   "site": "https://www.a-ma-maniere.com/",
-   "tier": "B",
-   "published": "2026-12-07T15:10:28+00:00",
-   "first_seen": "2026-12-07T16:03:24.151620+00:00",
-   "signals": [
-    "Collab"
-   ],
-   "summary": "Vendor: NIKE Type: SNEAKERS Price: 275.00 Low top sneakers. Lightweight knit upper with open mesh panels and contrast stitching. Front lacing with GYAKUSOU branded lace tips. Nike Swoosh branding on the side panels. Nike x GYAKUSOU co-branded insoles. Dual-layer ZoomX LT and ZoomX foam midsole with speckled detailing, GYAKUSOU branding, and Air Zoom cushioning in the forefoot. Rubber outsole. - Kn",
-   "image": "https://cdn.shopify.com/s/files/1/0626/9065/files/ALPHAFLYNEXTGYAKUSOU-1.jpg?v=1796421981",
-   "prices": [],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "c0670855f99e04c3",
-   "title": "Jordan Shift LN Offers Retro Runner Style For Around $100",
-   "link": "https://sneakerbardetroit.com/jordan-shift-ln-iron-grey-iu7482-001/",
-   "source": "Sneaker Bar Detroit",
-   "site": "https://sneakerbardetroit.com/",
-   "tier": "A",
-   "published": "2026-12-07T14:06:46+00:00",
-   "first_seen": "2026-12-07T16:03:24.151620+00:00",
-   "signals": [
-    "Other"
-   ],
-   "summary": "Jordan Brand adds a retro runner to its everyday lineup with the Jordan Shift LN. The low-cut shape has a bit of the Trunner feel, but what really catches the eye on this gray pair is how the leather wraps around the silver mesh. Each side has three curved openings, and a thin black layer […] The post Jordan Shift LN Offers Retro Runner Style For Around $100 appeared first on Sneaker Bar Detroit .",
-   "image": null,
-   "prices": [
-    "$100"
-   ],
-   "also_in": [],
-   "coverage": 1
-  },
-  {
-   "id": "65861d0503c36543",
-   "title": "A Silver Chain Drapes Across The Black Nike Air Force 1 Low “AF1 Charm”",
-   "link": "https://sneakerbardetroit.com/nike-air-force-1-low-af1-charm-ix0155-001/",
-   "source": "Sneaker Bar Detroit",
-   "site": "https://sneakerbardetroit.com/",
-   "tier": "A",
-   "published": "2026-12-07T14:03:45+00:00",
-   "first_seen": "2026-12-07T16:03:24.151620+00:00",
-   "signals": [
-    "Other"
-   ],
-   "summary": "The newest Air Force 1 Low features a silver chain that runs across the off-white Swoosh and features three individual charms spelling out “AF1.” Nike gave the idea a test run on a triple-white pair in 2021. The chain connects to a tiny loop next to the top eyelet and hangs down loosely on the […] The post A Silver Chain Drapes Across The Black Nike Air Force 1 Low “AF1 Charm” appeared first on Sn",
-   "image": null,
    "prices": [],
    "also_in": [],
    "coverage": 1
