@@ -5,8 +5,18 @@
 <link>https://chervinkos.github.io/rss-custom</link>
 <description>Only items labelled Review</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 13:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 13:00:00 GMT</lastBuildDate>
 <atom:link href="https://chervinkos.github.io/rss-custom/feed-review.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[Review] We like the Mizuno Hyperwarp Pacer, but it has one serious flaw</title>
+<link>https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-pacer-review/</link>
+<guid isPermaLink="false">829e0bd08301e998</guid>
+<pubDate>Thu, 24 Dec 2026 13:00:00 GMT</pubDate>
+<source url="https://believeintherun.com/">Believe in the Run</source>
+<category>Review</category>
+<description>The post We like the Mizuno Hyperwarp Pacer, but it has one serious flaw appeared first on Believe in the Run . Source: Believe in the Run</description>
+<enclosure url="https://believeintherun.com/media/2026-12-23/60678910-5657-44f4-bcf3-fa2b38d9bffc.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>[Review] Topo Athletic MTN 5 Review: New name, same great shoe</title>
 <link>https://believeintherun.com/shoe-reviews/topo-athletic-mtn-5-review/</link>
@@ -254,15 +264,6 @@
 <category>Review</category>
 <description>The post 497 | The Running Event Recap, A 59mm Salomon, The $600 Hyperwarp 96 appeared first on Believe in the Run . Prices: $600. Source: Believe in the Run</description>
 <enclosure url="https://believeintherun.com/media/2026-12-15/ac86b6e3-5462-4b9b-a823-e6a3b0cfc4e2.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>[Review] Jordan Tatum 5 Performance Review</title>
-<link>https://weartesters.com/jordan-tatum-5-performance-review/</link>
-<guid isPermaLink="false">0240d6a2428b573b</guid>
-<pubDate>Thu, 10 Dec 2026 23:51:08 GMT</pubDate>
-<source url="https://weartesters.com/">WearTesters</source>
-<category>Review</category>
-<description>While Jayson Tatum‘s signature line from Jordan Brand has been rather unspectacular up to this point, the Jordan… Source: WearTesters</description>
 </item>
 </channel>
 </rss>
