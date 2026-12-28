@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-27T20:55:46.219977+00:00",
+ "checked_at": "2026-12-28T00:52:38.313025+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -46,7 +46,7 @@
    "tier": "A",
    "ok": true,
    "entries": 18,
-   "kept": 1,
+   "kept": 0,
    "error": ""
   },
   {
@@ -103,7 +103,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "HTTPSConnectionPool(host='sneakerreport.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='sneakerrepo"
+   "error": "HTTPSConnectionPool(host='sneakerreport.com', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICAT"
   },
   {
    "name": "Highsnobiety",
