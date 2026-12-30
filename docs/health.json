@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-30T03:41:43.242644+00:00",
+ "checked_at": "2026-12-30T11:43:42.434712+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -30,7 +30,7 @@
    "tier": "A",
    "ok": true,
    "entries": 20,
-   "kept": 11,
+   "kept": 13,
    "error": ""
   },
   {
@@ -103,14 +103,14 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "HTTPSConnectionPool(host='sneakerreport.com', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICAT"
+   "error": "HTTPSConnectionPool(host='sneakerreport.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='sneakerrepo"
   },
   {
    "name": "Highsnobiety",
    "tier": "B",
    "ok": true,
-   "entries": 5,
-   "kept": 0,
+   "entries": 7,
+   "kept": 3,
    "error": ""
   },
   {
@@ -124,10 +124,10 @@
   {
    "name": "Heddels",
    "tier": "B",
-   "ok": false,
-   "entries": 0,
+   "ok": true,
+   "entries": 10,
    "kept": 0,
-   "error": "415 Client Error: Unsupported Media Type for url: https://www.heddels.com/feed/"
+   "error": ""
   },
   {
    "name": "r/frugalmalefashion",
