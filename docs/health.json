@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-31T07:14:33.347027+00:00",
+ "checked_at": "2026-12-31T15:39:18.902293+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -14,7 +14,7 @@
    "tier": "A",
    "ok": true,
    "entries": 10,
-   "kept": 8,
+   "kept": 7,
    "error": ""
   },
   {
@@ -54,7 +54,7 @@
    "tier": "A",
    "ok": true,
    "entries": 25,
-   "kept": 24,
+   "kept": 22,
    "error": ""
   },
   {
@@ -103,14 +103,14 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "HTTPSConnectionPool(host='sneakerreport.com', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='sneakerrepo"
+   "error": "HTTPSConnectionPool(host='sneakerreport.com', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICAT"
   },
   {
    "name": "Highsnobiety",
    "tier": "B",
    "ok": true,
-   "entries": 4,
-   "kept": 2,
+   "entries": 3,
+   "kept": 0,
    "error": ""
   },
   {
@@ -118,7 +118,7 @@
    "tier": "B",
    "ok": true,
    "entries": 12,
-   "kept": 12,
+   "kept": 10,
    "error": ""
   },
   {
