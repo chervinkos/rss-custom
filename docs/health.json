@@ -1,5 +1,5 @@
 {
- "checked_at": "2027-01-01T02:36:07.944026+00:00",
+ "checked_at": "2027-01-01T10:09:41.234290+00:00",
  "sources": [
   {
    "name": "Sneaker News",
@@ -30,7 +30,7 @@
    "tier": "A",
    "ok": true,
    "entries": 20,
-   "kept": 14,
+   "kept": 15,
    "error": ""
   },
   {
@@ -109,7 +109,7 @@
    "name": "Highsnobiety",
    "tier": "B",
    "ok": true,
-   "entries": 2,
+   "entries": 5,
    "kept": 0,
    "error": ""
   },
@@ -124,10 +124,10 @@
   {
    "name": "Heddels",
    "tier": "B",
-   "ok": true,
-   "entries": 10,
+   "ok": false,
+   "entries": 0,
    "kept": 0,
-   "error": ""
+   "error": "415 Client Error: Unsupported Media Type for url: https://www.heddels.com/feed/"
   },
   {
    "name": "r/frugalmalefashion",
@@ -175,7 +175,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://kith.com/collections/all.atom"
+   "error": "403 Client Error: Forbidden for url: https://kith.com/collections/all.atom"
   },
   {
    "name": "Concepts",
@@ -183,7 +183,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://cncpts.com/collections/all.atom"
+   "error": "403 Client Error: Forbidden for url: https://cncpts.com/collections/all.atom"
   },
   {
    "name": "Bodega",
@@ -191,7 +191,7 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://bdgastore.com/collections/all.atom"
+   "error": "403 Client Error: Forbidden for url: https://bdgastore.com/collections/all.atom"
   },
   {
    "name": "Undefeated",
@@ -199,15 +199,15 @@
    "ok": false,
    "entries": 0,
    "kept": 0,
-   "error": "404 Client Error: Not Found for url: https://undefeated.com/collections/all.atom"
+   "error": "403 Client Error: Forbidden for url: https://undefeated.com/collections/all.atom"
   },
   {
    "name": "A Ma Maniére",
    "tier": "B",
-   "ok": true,
-   "entries": 25,
-   "kept": 4,
-   "error": ""
+   "ok": false,
+   "entries": 0,
+   "kept": 0,
+   "error": "403 Client Error: Forbidden for url: https://www.a-ma-maniere.com/collections/all.atom"
   }
  ]
 }
