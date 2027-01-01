@@ -5,8 +5,18 @@
 <link>https://chervinkos.github.io/rss-custom</link>
 <description>Only items labelled Review</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 13:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 13:00:00 GMT</lastBuildDate>
 <atom:link href="https://chervinkos.github.io/rss-custom/feed-review.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>[Review] If we had to pick one Mizuno race day shoe, it would be this one</title>
+<link>https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-elite-2-review/</link>
+<guid isPermaLink="false">e1a7c3585ad1b68f</guid>
+<pubDate>Fri, 01 Jan 2027 13:00:00 GMT</pubDate>
+<source url="https://believeintherun.com/">Believe in the Run</source>
+<category>Review</category>
+<description>The post If we had to pick one Mizuno race day shoe, it would be this one appeared first on Believe in the Run . Source: Believe in the Run</description>
+<enclosure url="https://believeintherun.com/media/2026-12-29/edb4fd1d-5939-4f70-ae01-371b73576e50.jpg" length="0" type="image/jpeg"/>
+</item>
 <item>
 <title>[Review] We're not really sure who should run in Mizuno's $200 race day shoe</title>
 <link>https://believeintherun.com/shoe-reviews/mizuno-hyperwarp-racer-review/</link>
@@ -128,16 +138,6 @@
 <category>Review</category>
 <description>The post We like the Asics Gel-Nimbus 29, but we're also kind of confused appeared first on Believe in the Run . Source: Believe in the Run</description>
 <enclosure url="https://believeintherun.com/media/2026-12-16/a034218d-fc47-4516-9bdf-ae3488c1bce1.jpg" length="0" type="image/jpeg"/>
-</item>
-<item>
-<title>[Review] Here's what Veloci has improved on its Ascent II (and what it hasn't)</title>
-<link>https://believeintherun.com/shoe-reviews/veloci-ascent-ii-review/</link>
-<guid isPermaLink="false">83e853d0c4682693</guid>
-<pubDate>Fri, 18 Dec 2026 13:00:00 GMT</pubDate>
-<source url="https://believeintherun.com/">Believe in the Run</source>
-<category>Review</category>
-<description>The post Here's what Veloci has improved on its Ascent II (and what it hasn't) appeared first on Believe in the Run . Source: Believe in the Run</description>
-<enclosure url="https://believeintherun.com/media/2026-12-14/7a1a6814-faaf-427d-bd7d-97a6d7422614.jpg" length="0" type="image/jpeg"/>
 </item>
 </channel>
 </rss>
